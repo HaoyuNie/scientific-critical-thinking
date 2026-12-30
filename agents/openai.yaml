@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Critical Thinking"
+  short_description: "Evaluate claims, update on evidence and answer directly"
+  default_prompt: "Use $scientific-critical-thinking to assess my reasoning. Lead with your conclusion and the decisive evidence."
